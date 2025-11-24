@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "author": "Олена К.",
+        "role": "Схудла на 10кг",
+        "avatar": "https://placehold.co/100x100/orange/white?text=O",
+        "rating": 5,
+        "text": "Цей додаток змінив моє життя! Інтерфейс зручний, а тренування дійсно ефективні. Рекомендую всім!",
+        "verified": true
+    },
+    {
+        "id": 2,
+        "author": "Максим Д.",
+        "role": "Набрав м'язи",
+        "avatar": "https://placehold.co/100x100/blue/white?text=M",
+        "rating": 5,
+        "text": "Дуже крутий функціонал для відстеження прогресу. Графіки мотивують не зупинятися.",
+        "verified": true
+    },
+    {
+        "id": 3,
+        "author": "Ірина В.",
+        "role": "Займається вдома",
+        "avatar": "https://placehold.co/100x100/green/white?text=I",
+        "rating": 4,
+        "text": "Чудовий варіант для домашніх тренувань. Хотілося б більше вправ з йогою, але загалом супер.",
+        "verified": false
+    }
+]
